@@ -23,5 +23,5 @@ Your test case class should be named in such a way:
 
 For instance if you want to test your custom product model in module called “MyCustom_Module” you need to create a test case class with such name:
 
-`MyCustom_Module_Test_Model_Product` and extended from`EcomDev_PHPUnit_Test_Case`  class
+`MyCustom_Module_Test_Model_Product` and extended from `EcomDev_PHPUnit_Test_Case`  class
 Group directories can have as many nested levels as you wish, system collects test case files recursively.
