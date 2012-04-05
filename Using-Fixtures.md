@@ -26,6 +26,9 @@ This will look for the file MyTest/fixtures/testSize.yaml.
 
 This will look for the file MyTest/fixtures/someTestfile.yaml.
 
+## Shared Fixtures
+You can also tell to the testing framework to load fixtures for entire test case (class). This fixtures will be loaded in setUpBeforeClass and destroyed in tearDownAfterClass methods respectively. To use shared fixtures test class's doc block should contain `@loadSharedFixture` annotation. Default shared fixture file name is `default.yaml`.
+
 
 
 
